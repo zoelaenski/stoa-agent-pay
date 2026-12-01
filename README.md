@@ -28,7 +28,9 @@ No keys are committed. `.env` is gitignored.
 
 ## Result
 
-- Payment tx: _added after the real run_
-- Service output: _added after the real run_
+- Payment tx: [0x8f26d51e95838b3ef5a4db8253672cf19ff24e2e1ce84231c81340e4061bc118](https://robinhoodchain.blockscout.com/tx/0x8f26d51e95838b3ef5a4db8253672cf19ff24e2e1ce84231c81340e4061bc118)
+
+- Service output: the example service answered HTTP 200 with a one-call trade brief for USDG (Stoa safety check + CoinMarketCap market context), paid 0.01 USDG gaslessly from the payer wallet.
+
 
 Docs: https://stoadex.com/docs/agent-services
